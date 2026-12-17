@@ -1,0 +1,7 @@
+get aspect ratio
+
+change size so that it's not to big + take care of aspect ratio and size of cells so that it doesn't look streched
+
+check ink coverage
+
+print everything in a txt
